@@ -1,7 +1,7 @@
-## Compiling the Application
-
 > [!CAUTION]
 > **If you have already set up the application, are installing a new version and have the medications data file stored in the TARGET folder that the publish command, below, publishes to, you MUST take a backup of the medications data file BEFORE publishing the new version to the folder, as the publication process will overwrite any pre-existing medications file in that folder. The backup can be copied back post-publication**
+
+## Compiling the Application
 
 To build the application, use a terminal window to change to a folder holding a working copy of the solution then run the following command:
 
@@ -48,11 +48,19 @@ The publish command will create a file called "appsettings.json" in the TARGET f
 }
 ```
 
-Change the value of the "DataFile" key to be the absolute path to the location on the local machine where the medications data file is to be stored. At that location, create a JSON format file with the following content:
+Change the value of the "DataFile" key to be the absolute path to the location on the local machine where the medications data file is to be stored.
+
+## Creating a New Medications Data File
+
+If this is a new installation, create a JSON format file at the path pointed to by the "DataFile" property in the application settings with the following content:
 
 ```json
 []
 ```
+
+If this is an update to an existing installation and the data file is located in the TARGET folder, copy the backup taken before the update was published back into the TARGET folder.
+
+If this is an update to an existing installation but the data file is _not_ located in the TARGET folder, no action is required.
 
 ## Testing the Application
 
@@ -67,3 +75,7 @@ The publish command creates an executable in the TARGET folder named as follows:
 To test the application, run the executable with no parameters. The output should look as follows, as the medications file is currently empty:
 
 ![Empty Medications File](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Empty-Medications-File.png)
+
+## Installing a New Version
+
+To install a new version, first check out the latest version of the repository then follow the steps on compiling and configuring the application, above, noting the requirement to back-up the existing medications data file, first, if it's held in the TARGET folder.
