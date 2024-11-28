@@ -72,7 +72,7 @@ The publish command creates an executable in the TARGET folder named as follows:
 | MacOS   | MedicineTracker     |
 | Linux   | MedicineTracker     |
 
-To test the application, run the executable with no parameters. The output should look as follows, as the medications file is currently empty:
+To test the application, run the executable with no parameters. The output should be a table showing the currently configured medications, dose information and stock levels. If this is a new installation, and there are no medications configured, the output will consist of the title and table headers, only, with no table rows:
 
 ![Empty Medications File](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Empty-Medications-File.png)
 
