@@ -67,3 +67,7 @@ The publish command creates an executable in the TARGET folder named as follows:
 To test the application, run the executable with no parameters. The output should look as follows, as the medications file is currently empty:
 
 ![Empty Medications File](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Empty-Medications-File.png)
+
+## Installing a New Version
+
+To be completed
