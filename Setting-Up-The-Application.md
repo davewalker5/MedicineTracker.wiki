@@ -68,6 +68,7 @@ To test the application, run the executable with no parameters. The output shoul
 
 ![Empty Medications File](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Empty-Medications-File.png)
 
+
 ## Installing a New Version
 
 To be completed
