@@ -54,7 +54,7 @@ Change the value of the "DataFile" key to be the absolute path to the location o
 []
 ```
 
-## Testing the Applicationm
+## Testing the Application
 
 The publish command creates an executable in the TARGET folder named as follows:
 
