@@ -1,5 +1,8 @@
 ## Compiling the Application
 
+> [!Please Note]
+> **If you have already set up the application, are installing a new version and have the medications data file stored in the TARGET folder that the publish command, below, publishes to, you MUST take a backup of the medications data file BEFORE publishing the new version to the folder, as the publication process will overwrite any pre-existing medications file in that folder. The backup can be copied back post-publication**
+
 To build the application, use a terminal window to change to a folder holding a working copy of the solution then run the following command:
 
 ```bash
