@@ -16,10 +16,11 @@ Medications are listed alphabetically and each is given an alphabetical index nu
 
 Note that as this is an _alphabetical_ index number it may change between runs of the application if medications are added or deleted.
 
-The application settings file (appsettings.json in the TARGET folder) contains two properties that are used to apply colour to each medication based on current stock level, as a reminder to obtain more as stock levels get low:
+The application settings file (appsettings.json in the TARGET folder) contains three properties that are used to apply colour to each medication based on current stock level, as a reminder to obtain more as stock levels get low, and to calculate the "order more" date:
 
 | Property     | Type    | Usage                                                                                              |
 | ------------ | ------- | -------------------------------------------------------------------------------------------------- |
+| LeadTimeDays | integer | Number of days required to obtain more medication once an order has been placed                    |
 | WarningDays  | integer | When the number of daily doses drops to this level or below, medications are highlighted in yellow |
 | CriticalDays | integer | When the number of daily doses drops to this level or below, medications are highlighted in red    |
 
