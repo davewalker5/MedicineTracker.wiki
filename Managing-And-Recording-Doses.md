@@ -24,7 +24,7 @@ Where 3 is the index number (#) for the medication and "2" is the new number of 
 
 ![Set Dose](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Set-Dose.png)
 
-The daily dose has been changed as requested and the number of days left and "last day" have been recalculated. As these now lie within the low stock warning threshold, the medication is now highlighted in yellow in the output.
+The daily dose has been changed as requested and the number of days left, "last day" and "order more" date have been recalculated.
 
 ## Taking Doses
 
@@ -38,7 +38,7 @@ TARGET/MedicineTracker
 
 The output should look similar to the following:
 
-![Review Stock Levels](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Review-Stock-Levels.png)
+![Review Stock Levels](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Dose-Required.png)
 
 Suppose the requirement was to record taking a dose of "Medication Three". The following command would do this:
 
