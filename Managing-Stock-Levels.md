@@ -1,6 +1,6 @@
 The examples on this page are for a Linux-based machine and assume TARGET is the path to the folder that the application has been published to.
 
-## Reviewing Stock Levels
+## Reviewing Stock Levels
 
 To see the current medication levels, run the following command:
 
