@@ -64,7 +64,7 @@ Where '\*' is a wildcard maining "all medications". The output would look simila
 
 ![Take Dose For All Medications](https://github.com/davewalker5/MedicineTracker/blob/main/diagrams/Take-Dose-For-All-Medications.png)
 
-The stock level for each medication has been reduced by the number of tablets in their daily dose, the last taken dates have been advanced by one day and the remaining days have been updated accordingly.
+The stock level for each medication has been reduced by the number of tablets in their daily dose, the last taken dates have been advanced by one day and the remaining days have been updated accordingly. Note that medications where dose recording is up-to-date are not affected.
 
 ## Fast-Forwarding Doses
 
